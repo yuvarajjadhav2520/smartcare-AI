@@ -1,0 +1,10 @@
+serviceAccountKey.json
+backend/serviceAccountKey.json
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
